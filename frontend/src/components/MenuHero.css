@@ -1,0 +1,33 @@
+.menu-hero {
+  height: 100vh;
+  width: 100%;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+}
+
+.menu-hero-content h1 {
+  font-size: 3.5rem;
+  font-weight: 900;
+  margin-bottom: 10px;
+}
+
+.breadcrumbs {
+  font-size: 0.9rem;
+  letter-spacing: 2px;
+  font-weight: bold;
+}
+
+.breadcrumbs span:last-child {
+  color: #c8a97e; /* Gold color from the design */
+}
+
+@media (max-width: 768px) {
+  .menu-hero { height: 300px; }
+  .menu-hero-content h1 { font-size: 2.5rem; }
+}

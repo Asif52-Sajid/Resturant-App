@@ -1,0 +1,81 @@
+.about-section {
+  padding: 100px 0;
+  background-color: #fff;
+}
+
+.about-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  padding: 0 20px;
+}
+
+.about-text {
+  flex: 1;
+  min-width: 300px;
+  padding-right: 50px;
+}
+
+.subheading {
+  font-family: 'Great Vibes', cursive;
+  font-size: 2.5rem;
+  color: #c8a97e;
+  display: block;
+}
+
+.heading {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.about-text p {
+  color: #666;
+  font-size: 1.1rem;
+  line-height: 1.8;
+  margin-bottom: 30px;
+}
+
+.phone-number {
+  color: #c8a97e;
+  font-size: 2rem;
+}
+
+/* Statistics Grid */
+.about-stats {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  min-width: 300px;
+}
+
+.stat-box {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.stat-number {
+  font-size: 2.5rem;
+  color: #c8a97e;
+  margin-bottom: 5px;
+}
+
+.stat-label {
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  letter-spacing: 2px;
+  color: #333;
+  font-weight: 600;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+  .about-text {
+    padding-right: 0;
+    margin-bottom: 50px;
+    text-align: center;
+  }
+}

@@ -1,0 +1,56 @@
+/* Reset default browser margins */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif; /* Standard professional font */
+  background-color: whitesmoke;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Ensure the main content doesn't get hidden behind the fixed Navbar */
+main {
+  min-height: 80vh; 
+}
+
+
+
+.booking-form {
+  max-width: 400px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  background: #f9f9f9;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.booking-form input {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.form-row {
+  display: flex;
+  gap: 10px;
+}
+
+.submit-btn {
+  background-color: #ff6600;
+  color: white;
+  border: none;
+  padding: 12px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.submit-btn:hover {
+  background-color: #e65c00;
+}

@@ -1,0 +1,131 @@
+.menu-section {
+  padding: 100px 0;
+  background-color: #fff;
+}
+
+.menu-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.menu-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.menu-header .subheading {
+  font-family: 'Great Vibes', cursive;
+  font-size: 2.5rem;
+  color: #c8a97e;
+}
+
+.menu-tabs {
+  margin-bottom: 50px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.menu-tabs button {
+  background: none;
+  border: none;
+  font-weight: bold;
+  font-size: 1.1rem;
+  cursor: pointer;
+  padding: 10px 20px;
+  transition: 0.3s;
+}
+
+.menu-tabs button.active {
+  background: #c8a97e;
+  color: #fff;
+  border-radius: 5px;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* Two columns like the PDF */
+  gap: 0; /* Removing gaps for a tight professional look */
+}
+
+.menu-item {
+  display: flex;
+  background: whitesmoke;
+  height: 250px;
+}
+
+/* This creates the alternating look */
+.menu-item:nth-child(even) {
+  flex-direction: row-reverse;
+}
+
+.menu-img {
+  flex: 1;
+  background-size: cover;
+  background-position: center;
+}
+
+.menu-content {
+  flex: 1;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.menu-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.menu-info h3 {
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.price {
+  color: #c8a97e;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.menu-content p {
+  color: #777;
+  font-size: 0.9rem;
+  margin-bottom: 20px;
+}
+
+.order-btn {
+  width: fit-content;
+  padding: 8px 20px;
+  background: #c8a97e;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-size: 0.8rem;
+  border-radius: 3px;
+}
+
+@media (max-width: 768px) {
+  .menu-grid { 
+    grid-template-columns: 1fr; 
+  }
+  .menu-item, .menu-item:nth-child(even) {
+     flex-direction: column;
+     height: auto ; 
+    }
+
+ .menu-img { 
+    height: 300px ; 
+    width: 100% ;   
+    flex: none ;   
+    display: block ;
+    background-size: cover ;
+    background-position: center ;
+    background-repeat: no-repeat ;
+  }
+}

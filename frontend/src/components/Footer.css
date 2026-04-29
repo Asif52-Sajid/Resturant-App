@@ -1,0 +1,79 @@
+.footer {
+  background-color: #1a1a1a;
+  color: #ffffff;
+  padding: 80px 0 30px 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  padding: 0 20px;
+}
+
+.footer-col {
+  flex: 1;
+  min-width: 250px;
+  margin-bottom: 30px;
+  padding: 0 15px;
+}
+
+.footer-col h3 {
+  color: #c8a97e; /* Gold color from PDF */
+  font-size: 1.2rem;
+  margin-bottom: 25px;
+  text-transform: uppercase;
+}
+
+.footer-col p {
+  color: #999;
+  font-size: 0.9rem;
+  line-height: 1.8;
+}
+
+.hours-list {
+  list-style: none;
+}
+
+.hours-list li {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  color: #999;
+  margin-bottom: 10px;
+}
+
+.newsletter-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.newsletter-form input {
+  padding: 12px;
+  background: rgba(255,255,255,0.05);
+  border: 1px solid #333;
+  color: white;
+}
+
+.newsletter-form button {
+  padding: 12px;
+  background-color: #c8a97e;
+  border: none;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.footer-bottom {
+  text-align: center;
+  border-top: 1px solid #333;
+  margin-top: 50px;
+  padding-top: 30px;
+  color: #666;
+  font-size: 0.8rem;
+}

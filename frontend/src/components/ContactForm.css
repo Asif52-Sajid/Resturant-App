@@ -1,0 +1,78 @@
+.about-hero {
+  height: 100vh;
+  width: 100%;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+}
+
+.about-hero-content h1 {
+  font-size: 3.5rem;
+  font-weight: 900;
+  margin-bottom: 10px;
+}
+
+.breadcrumbs {
+  font-size: 0.9rem;
+  letter-spacing: 2px;
+  font-weight: bold;
+}
+
+.breadcrumbs span:last-child {
+  color: #c8a97e; /* Gold color from the design */
+}
+
+
+
+.contact-section {
+  padding: 80px 0;
+  background: #fff;
+}
+
+.contact-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* Side by side on desktop */
+  gap: 60px;
+}
+
+.section-title {
+  font-size: 2rem;
+  margin-bottom: 30px;
+  font-weight: 700;
+}
+
+.main-contact-form input, 
+.main-contact-form textarea {
+  width: 100%;
+  padding: 15px;
+  margin-bottom: 15px;
+  border: 1px solid #e6e6e6;
+  background: #fafafa;
+}
+
+.gold-btn {
+  background: #c8a97e;
+  color: white;
+  border: none;
+  padding: 15px 30px;
+  cursor: pointer;
+  text-transform: uppercase;
+}
+
+/* Mobile View */
+@media (max-width: 768px) {
+  .contact-grid {
+    grid-template-columns: 1fr; /* Stacked on mobile */
+  }
+}
